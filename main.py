@@ -5,7 +5,7 @@ UI for unlocking ESC MCUs for AM32 project
 
 VERSION = "1.1"
 PROBE = "stlink"
-MCU_LIST = ["H7x", "G0x", "L4x", "F421"]
+MCU_LIST = ["H7x", "G0x", "L4x", "F1x", "F421"]
 
 import tkinter as tk
 from tkinter import ttk, scrolledtext, filedialog, messagebox
@@ -38,6 +38,7 @@ TRANSLATIONS = {
             "MCU Type H7x -> Align Flight Controller (AP6-AP6mini)\n"
             "MCU Type G0x -> Align Mower and LED Panel\n"
             "MCU Type L4x -> Align ESC and PCU\n"
+            "MCU Type F1x -> Mower ESC (YS)\n"
             "MCU Type F421 -> 4-in-1 (M3-M450-M460-M490)"
         ),
         "lang_btn": "中文",
@@ -58,6 +59,7 @@ TRANSLATIONS = {
             "MCU 類型 H7x -> Align 飛控（AP6-AP6mini）\n"
             "MCU 類型 G0x -> Align 割草機與 LED 面板\n"
             "MCU 類型 L4x -> Align ESC 與 PCU\n"
+            "MCU Type F1x -> 割草機 ESC (YS)\n"
             "MCU 類型 F421 -> 四合一（M3-M450-M460-M490）"
         ),
         "lang_btn": "English",
